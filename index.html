@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staybnb</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="header">
+        <nav id="navBar">
+            <a href="house.html">  <img src="images/logo.png" class="logo"></a>
+           
+            <ul class="nav-links">
+                <li><a href="#" class="active"><b>Popular Places</b></a></li>
+                <li><a href="#"><b>Travel Outside</b></a></li>
+                <li><a href="listing.html"><b>Online Packages</b></a></li>
+            </ul>
+            <a href="#" class="register-btn">Register Now</a>
+            <i class="fas fa-bars" onclick="togglebtn()"></i>
+        </nav>
+        <div class="container">
+            <h1>Find your next stay</h1>
+            <div class="search-bar">
+                <form>
+                    <div class="location-input">
+                        <label>Location</label>
+                        <input type="text" placeholder="Where are you going?">
+                    </div>
+                    <div>
+                        <label>Check In</label>
+                        <input type="text" placeholder="Add Date">
+                    </div>
+                    <div>
+                        <label>Check Out</label>
+                        <input type="text" placeholder="Add Date">
+                    </div>
+                    <div>
+                        <label>Guest</label>
+                        <input type="text" placeholder="Add Guest">
+                    </div>
+                    <button type="submit"><img src="images/search.png"></button>
+
+
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+    <div class="container">
+        <h2 class="sub-title">Exclusives</h2>
+        <div class="exclusives">
+            <div>
+                <img src="images/Singapore.png" width="300" height="300">
+                <span>
+                    <h3>London</h3>
+                    <p>Stats @ $250</p>
+                </span>
+            </div>
+            <div>
+                <img src="images/Turkey.png" width="300" height="300">
+                <span>
+                    <h3>Turkey</h3>
+                    <p>Stats @ $250</p>
+                </span>
+            </div>
+            <div>
+                <img src="images/thailand.png" width="300" height="300">
+                <span>
+                    <h3>Thailand</h3>
+                    <p>Stats @ $250</p>
+                </span>
+            </div>
+            <div>
+                <img src="images/Dubai.png" width="300" height="300">
+                <span>
+                    <h3>Dubai</h3>
+                    <p>Stats @ $250</p>
+                </span>
+            </div>
+            <div>
+                <img src="images/Malaysia.png" width="300" height="300">
+                <span>
+                    <h3>Malaysia</h3>
+                    <p>Stats @ $250</p>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div>
+        <h2 class="sub-title">Trending Places</h2>
+        <div class="trending">
+            <div>
+                <img src="images/netherland.png" width="300" height="300">
+                <h3>Netherland</h3>
+            </div>
+            <div>
+                <img src="images/france.png" width="300" height="300">
+                <h3>France</h3>
+            </div>
+            <div>
+                <img src="images/Switzerland.png" width="300" height="300">
+                <h3>Switzerland</h3>
+            </div>
+            <div>
+                <img src="images/newyork.png" width="300" height="300">
+                <h3>New York</h3>
+            </div>
+            <div>
+                <img src="images/Singapore.png" width="300" height="300">
+                <h3>Singapore</h3>
+            </div>
+        </div>
+
+    </div>
+    <div class="cta">
+        <h3>Sharing <br>Is Earning Now</h3>
+        <p>Great opportunity to make money by <br>sharing your extra space.</p>
+        <a href="#" class="cta-btn">Know More</a>
+        <!-- br = line break -->
+    </div>
+
+    <h2 class="sub-title">Travellers Stories</h2>
+    <div class="stories">
+        <div>
+            <img src="images/story1.png" width="600" height="400">
+            <p>Popular European countries with a budget of just $10,000</p>
+        </div>
+        <div>
+            <img src="images/story2.png" width="600" height="400">
+            <p>Traveled more than 100 Countries in less than a year
+            <p>
+        </div>
+        <div>
+            <img src="images/story3.png" width="600" height="400">
+            <p>Best experience you get while traveling to Thailand</p>
+        </div>
+    </div>
+    <a href="#" class="start-btn">Start Making Money</a>
+    <div class="about-msg">
+        <h2>About Staybnb</h2>
+        <p>StayBNB appears to be a service focused on managing and optimizing short-term rentals,<br> particularly on
+            platforms like Airbnb.They offer digital guidebooks, 24/7 virtual assistance, and co-hosting services <br> to
+            help property owners and hosts improve their rentals performance. </p>
+        <div class="footer">
+            <img src="images/facebook-line.png">
+                <img src="images/youtube-line.png">
+                <img src="images/twitter-fill.png">
+                <img src="images/instagram-line.png">
+                <img src="images/linkedin-line.png">
+
+            <hr>
+            <p>Copyright 2021, Easy Tutorials.</p>
+
+
+
+
+        </div>
+
+    </div>
+    <script>
+        var navBar = documnet.getElementById("navBar");
+        function togglebtn(){
+            navBar.classList.toggle("hidemenu");
+        }
+        // when we click on menu button it will add this class name navBar and remobe this hidemanenu class name
+    </script>
+</body>
+
+</html>
